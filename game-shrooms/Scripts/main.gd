@@ -11,7 +11,7 @@ signal add_lives(score: int)
 
 var plus_points = 10
 var plus_score = 10
-var plus_lives = -1
+var plus_lives = 1
 var remove_rectangle : Array[Rect2] = [
 	Rect2(0,0,75,220),
 	Rect2(0,950,75,1150)]
