@@ -9,12 +9,24 @@ signal add_score(score: int)
 var plus_points = 10
 var plus_points_score = 10
 var tween: Tween = create_tween()
+var speed = 300
+var direction = 1
+var start: float
+
+func _ready() -> void:
+	start = position.x
+	changing_color()
+
+func _process(delta: float) -> void:
+	await get_tree().create_timer(3).timeout
+	position.x += speed * direction * delta
+	if position.x >= start + 10:
+		direction = -1
+	elif position.x <= start:
+		direction = 1
 
 func changing_color():
 	tween.tween_property(self, "modulate", Color.RED, 5)
-	
-func _ready() -> void:
-	changing_color()
 
 func _on_body_entered(body: Node2D) -> void:
 	if body is CharacterBody2D: 

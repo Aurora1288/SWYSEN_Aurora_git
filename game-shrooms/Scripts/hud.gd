@@ -83,7 +83,7 @@ func game_over():
 	audio_stream_player_2d.play()
 	menu_game_over.show()
 	label_message.hide()
-	#await get_tree().create_timer(2).timeout
+	
 
 
 func _on_button_difficulty_pressed() -> void:
