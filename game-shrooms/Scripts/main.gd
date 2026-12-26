@@ -12,9 +12,10 @@ signal add_lives(score: int)
 var plus_points = 10
 var plus_score = 10
 var plus_lives = 1
-var remove_rectangle : Array[Rect2] = [
-	Rect2(0,0,75,220),
-	Rect2(0,950,75,1150)]
+var remove_rectangle: Array[Rect2] = [
+	Rect2(0, 0, 400, 200),
+	Rect2(850, 0, 302, 200),
+	Rect2(730, 448, 422, 200)]
 	
 func _on_timer_timeout() -> void:
 	spawn()
@@ -28,6 +29,8 @@ func spawn() -> Node2D:
 	print ("toto")
 	var instance = object_scene.instantiate()
 	instance.position = Vector2(random_x, random_y)
+	while remove_rectangle[0].has_point(instance.position) or remove_rectangle[1].has_point(instance.position) or remove_rectangle[2].has_point(instance.position):
+		instance.position = Vector2(randf_range(0, size_screen.x), randf_range(0, size_screen.y))
 	add_child(instance)
 	instance.add_points.connect($HUD.new_points)
 	instance.add_to_group("mushrooms")

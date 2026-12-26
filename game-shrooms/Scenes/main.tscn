@@ -11,7 +11,7 @@
 script = ExtResource("1_kry3j")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1219996457]
-position = Vector2(236, 121)
+position = Vector2(885, 196)
 scale = Vector2(1.057869, 1.0509259)
 texture = ExtResource("1_8gbba")
 
@@ -22,7 +22,7 @@ speed = 250
 [node name="HUD" parent="." unique_id=2094142585 instance=ExtResource("4_jjvhh")]
 
 [node name="Marker2D" type="Marker2D" parent="." unique_id=1562083729]
-position = Vector2(951, 69)
+position = Vector2(789, 614)
 
 [node name="Timer" type="Timer" parent="." unique_id=381991388]
 wait_time = 2.5
@@ -31,6 +31,7 @@ wait_time = 2.5
 stream = ExtResource("5_kry3j")
 
 [node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="." unique_id=354026731]
+position = Vector2(184, 43)
 stream = ExtResource("6_21xkr")
 volume_db = -15.325
 

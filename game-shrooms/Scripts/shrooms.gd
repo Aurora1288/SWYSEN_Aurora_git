@@ -33,6 +33,7 @@ func _on_body_entered(body: Node2D) -> void:
 		add_points.emit(plus_points)
 		add_score.emit(plus_points_score)
 		visible = false
-		audio_stream_player_2d.play()
-		await audio_stream_player_2d.finished
 		queue_free()
+	audio_stream_player_2d.play()
+	await audio_stream_player_2d.finished
+		
